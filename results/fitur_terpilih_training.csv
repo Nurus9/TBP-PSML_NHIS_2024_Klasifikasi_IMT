@@ -1,0 +1,66 @@
+Fitur,MI,Deskripsi,Tipe,Missing_pct
+PHSTAT_A,0.030132281354596575,General health status,Kategorikal,0.03538292184305708
+ADVACTIVE_A,0.028038835209648512,Doctor advised increase activity,Kategorikal,2.78738795408083
+PREDIB_A,0.02121670028259749,Ever had prediabetes,Kategorikal,0.16118886617392672
+HYPEV_A,0.018898743401787866,Ever been told you had hypertension,Kategorikal,0.12580594433086964
+MODNR_A,0.015652691356557558,Moderate physical activity-number,Numerik,2.6655134455103004
+MODFREQW_A,0.014602974451990658,Frequency of moderate physical activity (times per week),Numerik,2.6655134455103004
+STRNR_A,0.014472160853405303,Strengthening physical activity-number,Numerik,2.6379933951879226
+PA18_05R_A,0.01418939394346417,Physical activity met guidelines for aerobic and/or strengthening activity,Kategorikal,3.8370813020915238
+HISPALLP_A,0.013968369004565597,Single and multiple race groups with Hispanic origin,Kategorikal,0.0
+RACEALLP_A,0.013256470930764732,Single and multiple race groups,Kategorikal,5.079415002358862
+DIBEV_A,0.012434615561105167,Ever had diabetes,Kategorikal,0.07076584368611416
+DIFF_A,0.01230755013272433,Difficulty walking or climbing steps,Kategorikal,0.027520050322377733
+PA18_02R_A,0.011855468819760129,Physical activity met guidelines for aerobic activity,Kategorikal,3.5500864915867276
+VIGTPR_A,0.010946619105486263,Vigorous physical activity-time period,Kategorikal,2.759867903758453
+STEPS_A,0.010780364218291217,Difficulty walking steps,Kategorikal,9.561251769146093
+WLK13M_A,0.010636047414049563,Difficulty walking 1/3 mile,Kategorikal,10.378990407296746
+MAXEDUCP_A,0.00994207514147916,Highest level of education of all the adults in the SA's family,Kategorikal,0.15332599465324737
+EDUCP_A,0.009811163662174507,Educational level of sample adult,Kategorikal,0.4088693190753263
+STRTPR_A,0.009217877401216209,Strengthening physical activity-time period,Kategorikal,2.6379933951879226
+STRFREQW_A,0.008712923034243758,Frequency of strengthening physical activity (times per week),Numerik,2.6379933951879226
+DRK12MWK_A,0.008057138222257372,"Days drank alcohol per week, past 12 months",Kategorikal,14.039157100172982
+SEX_A,0.008004831039234436,Sex of Sample Adult,Kategorikal,0.0
+VIGNR_A,0.007683318064602762,Vigorous physical activity-number,Numerik,2.759867903758453
+MODTPR_A,0.007571430286563736,Moderate physical activity-time period,Kategorikal,2.6655134455103004
+INCINTER_A,0.007512800169993235,Income from accounts,Kategorikal,5.806730618021701
+WLK100_A,0.0073026777286101085,Difficulty walking 100 yards,Kategorikal,9.549457461865073
+DRK12MTP_A,0.007029376947724277,Days drank alcohol past 12 months - time period,Kategorikal,14.039157100172982
+MODMIN_A,0.00678449892246169,Duration of moderate physical activity (in minutes),Numerik,29.98112910835037
+CHLEV_A,0.005807299145238745,Ever had high cholesterol,Kategorikal,0.28699481050479636
+ARTHEV_A,0.005762637238970049,Ever had arthritis,Kategorikal,0.11008020128951093
+DRKSTAT_A,0.005675939074270417,Alcohol drinking status,Kategorikal,3.1254914294700424
+RXDL12M_A,0.005586245947701226,"Delayed filling prescription to save money, past 12 months",Kategorikal,25.754835665985215
+RATCAT_A,0.005538055812098201,Ratio of family income to poverty threshold for SA's family,Kategorikal,0.0
+POVRATTC_A,0.005477365200163398,SA family poverty ratio (top-coded),Numerik,0.0
+HOMEWLK_A,0.005151466771053961,Freq walks near own home,Kategorikal,37.234628086177075
+CVDVAC1Y2_A,0.0051423085102211274,Year of most recent COVID-19 vaccine,Numerik,25.98679037584526
+RXSK12M_A,0.005128045013509462,"Skipped medication doses to save money, past 12 months",Kategorikal,25.754835665985215
+RXLS12M_A,0.005105725304461473,"Took less medication to save money, past 12 months",Kategorikal,25.74697279446454
+MODLTPR_A,0.004872875722919268,Length of moderate physical activity-time period,Kategorikal,29.98112910835037
+VIGFREQW_A,0.004819181971775333,Frequency of vigorous physical activity (times per week),Numerik,2.759867903758453
+AGEP_A,0.004779863540561369,Age of SA (top coded),Numerik,0.10614876552917124
+CTSCANEV1_A,0.004674165951592314,Ever have CT scan of chest area,Kategorikal,31.321748702626202
+FGEFRQTRD_A,0.004642853041100924,"How often tired, past 3m",Kategorikal,2.111181003302406
+RX12M_A,0.004591940044586325,"Took prescription medication, past 12 months",Kategorikal,0.9514074540022016
+URBRRL23,0.0045827737566762825,"2023 NCHS Urban-Rural Classification Scheme for Counties, public",Kategorikal,0.0
+MARSTAT_A,0.004557879459237397,Current marital status of sample adult,Kategorikal,3.699481050479635
+WLKLEIS_A,0.004554792858038097,"Walk for leisure, past 7 days",Kategorikal,3.978612989463752
+LEGMSTAT_A,0.004428880016285251,Legal marital status of sample adult,Kategorikal,3.6876867431986162
+FDSCAT4_A,0.0043579034315533605,Adult 4 category food security recode,Kategorikal,4.041515961629187
+TRAVEL_A,0.00430950433332084,Travel to other countries since 1995,Kategorikal,1.2895109293914138
+SOCWRKLIM_A,0.0038715755768803503,Work limited due to health problem,Kategorikal,0.09042302248781255
+WLKTRAN_A,0.0038687678263866574,"Walk for transportation, past 7 days",Kategorikal,3.939298631860355
+FGELNGTRD_A,0.0038324171653738963,How long tiredness lasted,Kategorikal,30.48435288567385
+DISAB3_A,0.0038264137198858877,Disability status,Kategorikal,0.0
+ANYDIFF_A,0.0037675526382565452,Functioning difficulties status,Kategorikal,0.0
+SLPREST_A,0.003623987473993272,"Wake up well rested, past 30 days",Kategorikal,3.215914451957855
+FDSRUNOUT_A,0.0035684245448993684,Worry food would run out,Kategorikal,4.049378833149866
+NATUSBORN_A,0.0035662580273318383,Born in U.S. or U.S. territory,Kategorikal,3.6365780783142
+LSATIS4_A,0.003337962974621839,Life satisfaction/dissatisfaction,Kategorikal,0.27913193898411703
+FDSBALANCE_A,0.003206754008127804,Couldn't afford to eat balanced meals,Kategorikal,4.088693190753263
+FGELEVTRD_A,0.003202286106975928,Level of tiredness,Kategorikal,30.480421449913507
+COVER_A,0.003162001478331189,Health insurance hierarchy under 65,Kategorikal,33.75530743827646
+FDSLAST_A,0.0031431264803060844,Food didn't last,Kategorikal,4.065104576191225
+DEPEV_A,0.00314105893040553,Ever had depression,Kategorikal,0.12580594433086964
+SLPHOURS_A,0.0031022851513826666,Hours of sleep in a 24-hour period,Numerik,3.3299260890077056

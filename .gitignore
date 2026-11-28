@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+__pycache__/
+/data/adult24.csv
+/data/nhis2024_codebook.json
+/data/Adult-codebook.pdf

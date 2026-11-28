@@ -1,0 +1,102 @@
+{
+  "seed": 2027,
+  "fast_check": false,
+  "device": "gpu",
+  "run_mode": "final",
+  "inner_folds": 3,
+  "folds": 5,
+  "max_missing": 0.4,
+  "top_k": 65,
+  "exclude_pregnant": true,
+  "raw_shape": [
+    32629,
+    630
+  ],
+  "n_train": 25436,
+  "n_test": 6360,
+  "n_features": 65,
+  "cv_winner": [
+    "CatBoost",
+    "SMOTENC"
+  ],
+  "models": [
+    "SVM",
+    "CatBoost",
+    "RandomForest"
+  ],
+  "handling": [
+    "Baseline",
+    "ROS",
+    "RUS",
+    "SMOTENC",
+    "ClassWeight"
+  ],
+  "source": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Datasets/NHIS/2024/adult24csv.zip",
+  "codebook": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Dataset_Documentation/NHIS/2024/Adult-codebook.pdf",
+  "codebook_source": "cache ZIP",
+  "tuning_handling": "Baseline",
+  "tuning_criterion": [
+    "MacroF1_mean",
+    "BalancedAccuracy_mean",
+    "Candidate"
+  ],
+  "search_grid": {
+    "SVM": {
+      "C": [
+        0.5,
+        1.0,
+        2.0
+      ],
+      "gamma": [
+        0.0125,
+        0.025
+      ]
+    },
+    "RandomForest": {
+      "n_estimators": [
+        200,
+        300
+      ],
+      "min_samples_leaf": [
+        3,
+        5
+      ],
+      "max_features": [
+        "sqrt",
+        0.5
+      ]
+    },
+    "CatBoost": {
+      "iterations": [
+        300,
+        400
+      ],
+      "depth": [
+        5,
+        6
+      ],
+      "learning_rate": [
+        0.03,
+        0.06
+      ]
+    }
+  },
+  "selected_params_refit": {
+    "CatBoost": {
+      "depth": 5,
+      "iterations": 300,
+      "learning_rate": 0.06
+    },
+    "SVM": {
+      "C": 0.5,
+      "gamma": 0.0125
+    },
+    "RandomForest": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 3,
+      "n_estimators": 300
+    }
+  },
+  "fit_tuning_cv": 330,
+  "fit_tuning_refit": 66
+}
